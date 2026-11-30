@@ -1,0 +1,17 @@
+{
+  "name": "psp-textbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Probability and Stochastic Processes - a postgraduate digital textbook (static site).",
+  "scripts": {
+    "build": "python3 build/build.py",
+    "audit": "python3 tools/audit.py",
+    "verify": "python3 tools/verify_numbers.py",
+    "check": "npm run verify && npm run build && npm run audit",
+    "serve": "python3 -m http.server 8000 --directory site",
+    "clean": "rm -rf site"
+  },
+  "dependencies": {
+    "katex": "0.16.11"
+  }
+}

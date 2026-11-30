@@ -1,0 +1,384 @@
+{
+  "note": "Chapter and section inventories were extracted from the four uploaded PDFs. Only chapter/section identifiers are cited in the textbook; printed page numbers are cited only where they were read directly off the page during source analysis.",
+  "books": [
+    {
+      "key": "TB1",
+      "short": "Hoel",
+      "authors": "Paul G. Hoel, Sidney C. Port, Charles J. Stone",
+      "title": "Introduction to Stochastic Processes",
+      "series": "The Houghton Mifflin Series in Statistics",
+      "role": "Primary source for Module 5 (Markov chains, stationary distributions, second-order processes).",
+      "chapters": [
+        {
+          "n": "1",
+          "title": "Markov Chains",
+          "sections": [
+            "1.1 Introduction",
+            "1.2 Examples of Markov chains",
+            "1.3 The transition probability matrix",
+            "1.4 The n-step transition probabilities",
+            "1.5 The classification of states",
+            "1.6 Absorption probabilities",
+            "1.7 First passage times",
+            "1.8 The gambler's ruin problem",
+            "1.9 Branching processes"
+          ]
+        },
+        {
+          "n": "2",
+          "title": "Stationary Distributions of a Markov Chain",
+          "sections": [
+            "Stationary distributions",
+            "Limiting distributions",
+            "Existence and uniqueness",
+            "Reversible chains"
+          ]
+        },
+        {
+          "n": "3",
+          "title": "Markov Pure Jump Processes",
+          "sections": [
+            "Holding times",
+            "The infinitesimal generator",
+            "Kolmogorov forward and backward equations",
+            "Birth and death processes"
+          ]
+        },
+        {
+          "n": "4",
+          "title": "Second Order Processes",
+          "sections": [
+            "Covariance functions",
+            "Stationarity in the wide sense",
+            "Spectral representation"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TB2",
+      "short": "Rotar",
+      "authors": "Vladimir I. Rotar",
+      "title": "Probability and Stochastic Modeling",
+      "role": "Primary source for Modules 1-2 (probability spaces, counting, conditioning) and Module 4-5 (LLN, convergence, Markov chains, counting processes).",
+      "chapters": [
+        {
+          "n": "1",
+          "title": "Basic Notions",
+          "sections": [
+            "1.1 Sample space",
+            "1.2 Events",
+            "1.3 Class of events",
+            "2.1 Probability measure",
+            "2.2 Probabilities in discrete spaces",
+            "2.3 Examples of probability measures in non-discrete spaces",
+            "2.4 Probability space",
+            "2.5 Some properties of probability measures",
+            "2.6 Continuity of probability measures",
+            "3.1 The basic counting principle",
+            "3.2 Permutations",
+            "3.3 Partitions into groups",
+            "3.4 Samples",
+            "3.5 Sampling and occupancy problems",
+            "3.6 Matching"
+          ]
+        },
+        {
+          "n": "2",
+          "title": "Independence. Conditional Probability",
+          "sections": [
+            "1.1 Definitions and examples",
+            "1.2 Independent trials",
+            "2.1 Conditional probability",
+            "2.2 Multiplication rule and probabilities on trees",
+            "2.3 The law of total probability",
+            "2.4 Random walk and ruin probability",
+            "2.5 Choosing the best object",
+            "2.6 Bayes' formula",
+            "2.7 The two-armed bandit problem"
+          ]
+        },
+        {
+          "n": "3",
+          "title": "Discrete Random Variables",
+          "sections": [
+            "1.1 Random variables and their distributions",
+            "1.2 Random vectors and joint distributions",
+            "2.1 Definitions and properties of expectation",
+            "2.2 Expectation of non-negative integer-valued variables",
+            "2.4 Jensen's inequality",
+            "3.1-3.3 Variance and inequalities for deviations",
+            "4.1 The binomial distribution",
+            "4.2 The multinomial distribution",
+            "4.3 The geometric distribution",
+            "4.4 The negative binomial distribution",
+            "4.5 The Poisson distribution and theorem"
+          ]
+        },
+        {
+          "n": "4",
+          "title": "Generating Functions. Branching Processes. Random Walk",
+          "sections": [
+            "Probability generating functions",
+            "Branching processes",
+            "Random walk revisited"
+          ]
+        },
+        {
+          "n": "5",
+          "title": "Markov Chains",
+          "sections": [
+            "Transition matrices",
+            "The Chapman-Kolmogorov equations",
+            "Classification of states and ergodicity",
+            "Stationary distributions",
+            "Limiting behaviour"
+          ]
+        },
+        {
+          "n": "6",
+          "title": "Continuous Random Variables",
+          "sections": [
+            "Densities and distribution functions",
+            "1.4.2 Expectations",
+            "The normal, exponential and gamma laws",
+            "Transformations"
+          ]
+        },
+        {
+          "n": "9",
+          "title": "The Central Limit Theorem for Independent Random Variables",
+          "sections": [
+            "Characteristic functions",
+            "The classical CLT",
+            "Local limit theorems",
+            "Non-identically distributed summands"
+          ]
+        },
+        {
+          "n": "10",
+          "title": "Covariance Analysis. The Multivariate Normal Distribution",
+          "sections": [
+            "Covariance matrices",
+            "Correlation",
+            "The multivariate normal law",
+            "Linear transformations"
+          ]
+        },
+        {
+          "n": "12",
+          "title": "Stochastic Processes in a General Setup: Preliminaries",
+          "sections": [
+            "Definitions and finite-dimensional distributions",
+            "Kolmogorov consistency",
+            "Stationarity and ergodicity"
+          ]
+        },
+        {
+          "n": "13",
+          "title": "Counting and Queueing Processes. Birth and Death Processes",
+          "sections": [
+            "The Poisson process",
+            "Inter-arrival times",
+            "Thinning and superposition",
+            "Non-homogeneous Poisson processes"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TB3",
+      "short": "Rohatgi & Saleh",
+      "authors": "Vijay K. Rohatgi, A. K. Md. Ehsanes Saleh",
+      "title": "An Introduction to Probability and Statistics",
+      "edition": "3rd edition, Wiley, 2015",
+      "role": "Principal reference for the rigorous measure-theoretic development of Modules 1-4 (axioms, distribution functions, transformations, generating functions, convergence and limit theorems).",
+      "chapters": [
+        {
+          "n": "1",
+          "title": "Probability",
+          "sections": [
+            "1.1 Sample Space",
+            "1.2 Probability Axioms",
+            "1.3 Combinatorics: Probability on Finite Sample Spaces",
+            "1.4 Conditional Probability and Bayes Theorem",
+            "1.5 Independence of Events"
+          ]
+        },
+        {
+          "n": "2",
+          "title": "Random Variables and Their Probability Distributions",
+          "sections": [
+            "2.1 Random Variables",
+            "2.2 Probability Distribution of a Random Variable",
+            "2.3 Discrete and Continuous Random Variables",
+            "2.4 Functions of a Random Variable"
+          ]
+        },
+        {
+          "n": "3",
+          "title": "Moments and Generating Functions",
+          "sections": [
+            "3.1 Moments of a Distribution Function",
+            "3.2 Generating Functions",
+            "3.3 Some Moment Inequalities"
+          ]
+        },
+        {
+          "n": "4",
+          "title": "Multiple Random Variables",
+          "sections": [
+            "4.1 Multiple Random Variables",
+            "4.2 Independent Random Variables",
+            "4.3 Functions of Several Random Variables",
+            "4.4 Covariance, Correlation and Moments",
+            "4.5 Conditional Expectation",
+            "4.6 Order Statistics and Their Distributions"
+          ]
+        },
+        {
+          "n": "5",
+          "title": "Some Special Distributions",
+          "sections": [
+            "5.1 Some Discrete Distributions",
+            "5.2 Some Continuous Distributions",
+            "5.3 Bivariate and Multivariate Normal Distributions",
+            "5.4 Exponential Family of Distributions"
+          ]
+        },
+        {
+          "n": "7",
+          "title": "Basic Asymptotics: Large Sample Theory",
+          "sections": [
+            "7.1 Modes of Convergence",
+            "7.2 Weak Law of Large Numbers",
+            "7.3 Strong Law of Large Numbers",
+            "7.4 Limiting Moment Generating Functions",
+            "7.6 The Central Limit Theorem"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TB4",
+      "short": "Spiegel, Schiller & Srinivasan",
+      "authors": "Murray R. Spiegel, John J. Schiller, R. Alu Srinivasan",
+      "title": "Schaum's Outline of Probability and Statistics",
+      "role": "Source of worked numerical problems, drill exercises and applied examples used in the Level 2 and Level 3 problem sets.",
+      "chapters": [
+        {
+          "n": "1",
+          "title": "Basic Probability",
+          "sections": [
+            "Sets and probability",
+            "Counting sample points",
+            "Permutations and combinations",
+            "Conditional probability and independence",
+            "Bayes' theorem"
+          ]
+        },
+        {
+          "n": "2",
+          "title": "Random Variables and Probability Distributions",
+          "sections": [
+            "Discrete and continuous random variables",
+            "Distribution functions",
+            "Joint distributions",
+            "Marginal and conditional distributions",
+            "Change of variable"
+          ]
+        },
+        {
+          "n": "3",
+          "title": "Mathematical Expectation",
+          "sections": [
+            "Expectation of a random variable",
+            "Moments",
+            "Chebyshev's inequality",
+            "Moment generating functions",
+            "Covariance and correlation",
+            "Conditional expectation"
+          ]
+        },
+        {
+          "n": "4",
+          "title": "Special Probability Distributions",
+          "sections": [
+            "Binomial",
+            "Poisson",
+            "Geometric and negative binomial",
+            "Uniform",
+            "Exponential and gamma",
+            "Normal",
+            "Chi-square, t and F"
+          ]
+        }
+      ]
+    }
+  ],
+  "external": [
+    {
+      "id": "durrett",
+      "authors": "Rick Durrett",
+      "title": "Probability: Theory and Examples",
+      "edition": "5th ed., Cambridge University Press",
+      "use": "Supplementary: measure-theoretic proofs of the SLLN, Borel-Cantelli lemmas, ergodic theorems."
+    },
+    {
+      "id": "grimmett",
+      "authors": "Geoffrey Grimmett, David Stirzaker",
+      "title": "Probability and Random Processes",
+      "edition": "3rd ed., Oxford University Press",
+      "use": "Supplementary: Markov chains, Poisson process, stationarity and ergodicity."
+    },
+    {
+      "id": "billingsley",
+      "authors": "Patrick Billingsley",
+      "title": "Probability and Measure",
+      "edition": "3rd ed., Wiley",
+      "use": "Supplementary: sigma-algebras, conditional expectation as a Radon-Nikodym derivative, characteristic functions."
+    },
+    {
+      "id": "feller2",
+      "authors": "William Feller",
+      "title": "An Introduction to Probability Theory and Its Applications, Vol. II",
+      "edition": "2nd ed., Wiley",
+      "use": "Supplementary: renewal theory, limit theorems, Berry-Esseen discussion."
+    },
+    {
+      "id": "shiryaev",
+      "authors": "Albert N. Shiryaev",
+      "title": "Probability",
+      "edition": "2nd ed., Springer",
+      "use": "Supplementary: limit theorems for independent variables, characteristic functions."
+    },
+    {
+      "id": "ross",
+      "authors": "Sheldon M. Ross",
+      "title": "Stochastic Processes",
+      "edition": "2nd ed., Wiley",
+      "use": "Supplementary: Poisson process properties, Markov chain applications."
+    },
+    {
+      "id": "nist",
+      "authors": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods",
+      "url": "https://www.itl.nist.gov/div898/handbook/",
+      "use": "Verification of distribution formulae and parameterisations."
+    },
+    {
+      "id": "mit-ocw",
+      "authors": "MIT OpenCourseWare",
+      "title": "18.05 Introduction to Probability and Statistics; 6.436 Fundamentals of Probability",
+      "url": "https://ocw.mit.edu/",
+      "use": "Cross-checking of theorem statements and worked examples."
+    },
+    {
+      "id": "stanford",
+      "authors": "Stanford University",
+      "title": "CS 109 / STATS 116 course notes",
+      "url": "https://web.stanford.edu/class/cs109/",
+      "use": "Pedagogical cross-checking of conditioning and Bayes examples."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "ex01",
+  "type": "mcq",
+  "q": "Which is a probability space for 'a point chosen uniformly from $(0,2]$'?",
+  "explanation": "The measure must be normalised to total mass one, so Lebesgue measure divided by the length 2 works; the power set cannot carry Lebesgue measure consistently.",
+  "hint": "Normalise the measure to total mass one.",
+  "options": [
+   "$((0,2],\\mathcal{B}((0,2]),\\text{Lebesgue}/2)$",
+   "$((0,2],2^{(0,2]},\\text{Lebesgue})$",
+   "$(\\mathbb{R},\\mathcal{B}(\\mathbb{R}),\\text{Lebesgue})$",
+   "$((0,2],\\mathcal{B}((0,2]),\\text{counting measure})$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "ex02",
+  "type": "num",
+  "q": "An urn holds 5 red and 7 blue balls. Four are drawn without replacement. Compute the probability that exactly two are red. Give four decimals.",
+  "explanation": "Hypergeometric: $\\binom{5}{2}\\binom{7}{2}/\\binom{12}{4}=10\\cdot21/495=210/495=0.4242$.",
+  "hint": "Choose red from red, blue from blue.",
+  "answer": 0.4242,
+  "tol": 0.002,
+  "unit": "probability"
+ },
+ {
+  "id": "ex03",
+  "type": "mcq",
+  "q": "$\\Prob(A)=0.6$, $\\Prob(B)=0.5$, $\\Prob(A\\cup B)=0.8$. Then $A$ and $B$ are",
+  "explanation": "$\\Prob(A\\cap B)=0.6+0.5-0.8=0.3=0.6\\times0.5$, so they are independent. They are not exclusive since the intersection has positive probability.",
+  "hint": "Compute the intersection.",
+  "options": [
+   "independent",
+   "mutually exclusive",
+   "neither independent nor exclusive",
+   "complements"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "ex04",
+  "type": "num",
+  "q": "$X\\sim\\Bin(20,0.25)$. Compute $\\Var(X)$. Give three decimals.",
+  "explanation": "$np(1-p)=20\\times0.25\\times0.75=3.75$.",
+  "hint": "Use the binomial variance formula.",
+  "answer": 3.75,
+  "tol": 0.01,
+  "unit": ""
+ },
+ {
+  "id": "ex05",
+  "type": "mcq",
+  "q": "Which function is a valid density on $\\mathbb{R}$?",
+  "explanation": "Only the normalised Cauchy density integrates to one. The first integrates to $\\pi$, the third is not integrable on $(-\\infty,0)$, the fourth is negative for $x<0$.",
+  "hint": "Check that the integral equals one.",
+  "options": [
+   "$f(x)=1/(1+x^2)$",
+   "$f(x)=\\frac{1}{\\pi(1+x^2)}$",
+   "$f(x)=e^{-x}$ on all of $\\mathbb{R}$",
+   "$f(x)=x$ on $(0,2)$"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "ex06",
+  "type": "num",
+  "q": "$X\\sim\\Exp(0.5)$. Compute the median. Give three decimals.",
+  "explanation": "Solve $1-e^{-0.5m}=0.5$: $m=\\ln2/0.5=2\\ln2\\approx1.386$.",
+  "hint": "Set $F(m)=1/2$.",
+  "answer": 1.386,
+  "tol": 0.005,
+  "unit": ""
+ },
+ {
+  "id": "ex07",
+  "type": "mcq",
+  "q": "$X$ and $Y$ are independent with $\\Var X=2$, $\\Var Y=3$. Then $\\Var(2X-3Y)$ is",
+  "explanation": "$\\Var(2X-3Y)=4\\Var X+9\\Var Y=8+27=35$, the cross term vanishing by independence.",
+  "hint": "Square the coefficients, and the minus sign disappears.",
+  "options": [
+   "8",
+   "29",
+   "35",
+   "13"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "ex08",
+  "type": "num",
+  "q": "$X,Y$ independent standard normals. Compute $\\Cov(X,X+Y)$.",
+  "explanation": "$\\Cov(X,X+Y)=\\Var X+\\Cov(X,Y)=1+0=1$.",
+  "hint": "Bilinearity, and independence kills the cross term.",
+  "answer": 1,
+  "tol": 0.01,
+  "unit": ""
+ },
+ {
+  "id": "ex09",
+  "type": "mcq",
+  "q": "The density of $Y=e^{X}$ when $X\\sim\\normal(0,1)$ is",
+  "explanation": "$f_Y(y)=\\frac{1}{y\\sqrt{2\\pi}}e^{-(\\ln y)^2/2}$ on $y>0$: the log-normal, obtained from the monotone transformation formula with $h(y)=\\ln y$.",
+  "hint": "Use $h(y)=\\ln y$, $|h'|=1/y$.",
+  "options": [
+   "normal",
+   "log-normal",
+   "exponential",
+   "gamma"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "ex10",
+  "type": "num",
+  "q": "$X\\sim\\Poi(4)$. Compute $\\Prob(X\\le1)$. Give four decimals.",
+  "explanation": "$e^{-4}(1+4)=5e^{-4}\\approx0.0916$.",
+  "hint": "Sum the $k=0$ and $k=1$ terms.",
+  "answer": 0.0916,
+  "tol": 0.001,
+  "unit": "probability"
+ },
+ {
+  "id": "ex11",
+  "type": "mcq",
+  "q": "Which statement about conditional expectation is false?",
+  "explanation": "$\\E[X|Y]=\\E X$ holds only when $X$ is independent of $Y$ (or $Y$ is degenerate). The other three are general properties.",
+  "hint": "Independence is needed for the third.",
+  "options": [
+   "$\\E[X|Y]$ is a function of $Y$",
+   "$\\E[\\E[X|Y]]=\\E X$",
+   "$\\E[X|Y]=\\E X$ always",
+   "$\\E[aX+b|Y]=a\\E[X|Y]+b$"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "ex12",
+  "type": "num",
+  "q": "$X_1,\\dots,X_{50}$ i.i.d. mean 2, variance 4. Approximate $\\Prob(\\bar X<1.7)$ by the CLT. Give four decimals.",
+  "explanation": "$\\sigma/\\sqrt n=2/\\sqrt{50}=0.2828$; $z=(1.7-2)/0.2828=-1.0607$; $\\Phi(-1.0607)\\approx0.1446$.",
+  "hint": "Standardise with $\\sigma/\\sqrt n$.",
+  "answer": 0.1446,
+  "tol": 0.004,
+  "unit": "probability"
+ },
+ {
+  "id": "ex13",
+  "type": "mcq",
+  "q": "Which sequence converges almost surely but not in $L^1$?",
+  "explanation": "$X_n=n\\indicator{(0,1/n)}\\to0$ for every $\\omega>0$, so almost surely; but $\\E X_n=1$ for all $n$, so no $L^1$ convergence.",
+  "hint": "Look for a sequence whose expectation stays constant.",
+  "options": [
+   "$X_n=\\indicator{(0,1/n)}$",
+   "$X_n=n\\indicator{(0,1/n)}$",
+   "$X_n=(-1)^n$",
+   "$X_n=\\Unif(0,1/n)$"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "ex14",
+  "type": "mcq",
+  "q": "By the second Borel\u2013Cantelli lemma, independent events with $\\Prob(A_n)=1/n$ occur infinitely often with probability",
+  "explanation": "$\\sum_n1/n=\\infty$ and the events are independent, so the probability is one.",
+  "hint": "The harmonic series diverges.",
+  "options": [
+   "0",
+   "1",
+   "$1/e$",
+   "between 0 and 1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "ex15",
+  "type": "num",
+  "q": "A Poisson process has rate 2 per minute. Compute $\\Prob(N_{0.5}=0)$. Give four decimals.",
+  "explanation": "$\\lambda t=1$, so the probability is $e^{-1}\\approx0.3679$.",
+  "hint": "$N_t\\sim\\Poi(\\lambda t)$.",
+  "answer": 0.3679,
+  "tol": 0.002,
+  "unit": "probability"
+ },
+ {
+  "id": "ex16",
+  "type": "num",
+  "q": "For $P=[[0.9,0.1],[0.2,0.8]]$, compute the stationary probability of state 1. Give four decimals.",
+  "explanation": "$0.1\\pi_1=0.2\\pi_2$ gives $\\pi_1=2\\pi_2$, so $\\pi=(2/3,1/3)$.",
+  "hint": "Balance the flows.",
+  "answer": 0.6667,
+  "tol": 0.003,
+  "unit": ""
+ },
+ {
+  "id": "ex17",
+  "type": "mcq",
+  "q": "Which condition guarantees that $p_{ij}^{(n)}\\to\\pi_j$ for every starting state?",
+  "explanation": "Periodicity prevents convergence of $P^n$ even when $\\pi$ is unique; aperiodicity is exactly the missing hypothesis.",
+  "hint": "Think of the two-state swap chain.",
+  "options": [
+   "irreducibility only",
+   "irreducibility and positive recurrence",
+   "irreducibility, positive recurrence and aperiodicity",
+   "stationarity of the initial distribution"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "ex18",
+  "type": "mcq",
+  "q": "For a wide-sense stationary process, the autocovariance satisfies",
+  "explanation": "Symmetry comes from $\\Cov(X_{t+h},X_t)=\\Cov(X_t,X_{t+h})$ and the bound from Cauchy\u2013Schwarz. Autocovariances can be negative, and need not be convex.",
+  "hint": "Use Cauchy\u2013Schwarz.",
+  "options": [
+   "$\\gamma(h)=\\gamma(-h)$ and $|\\gamma(h)|\\le\\gamma(0)$",
+   "$\\gamma(h)\\ge0$ for all $h$",
+   "$\\gamma$ is convex",
+   "$\\gamma(h)\to\\infty$ as $h\to\\infty$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "ex19",
+  "type": "concept",
+  "q": "State the central limit theorem precisely, including its hypotheses, and explain why the standardisation uses $\\sqrt n$.",
+  "explanation": "Let $X_1,X_2,\\dots$ be i.i.d. with mean $\\mu$ and variance $\\sigma^2\\in(0,\\infty)$. Then $\\sqrt n(\\bar X_n-\\mu)/\\sigma\\dto\\normal(0,1)$. The variance of $\\bar X_n$ is $\\sigma^2/n$, so its standard deviation is $\\sigma/\\sqrt n$; dividing the deviation by that scale produces a variable with unit variance, and $\\sqrt n$ is exactly that reciprocal scale. Without it the deviation would shrink to zero (the law of large numbers) and no non-degenerate limit would appear.",
+  "hint": "Include the hypotheses, and compute $\\Var(\\bar X_n)$.",
+  "answer": null
+ }
+]

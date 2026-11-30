@@ -1,0 +1,149 @@
+[
+ {
+  "id": "m1-dice",
+  "module": 1,
+  "title": "Dice and coin sampler",
+  "subtitle": "Relative frequencies against the theoretical law",
+  "math": "For a fair die each face has probability 1/6. By the law of large numbers the observed relative frequency of face k converges to its probability as the number of rolls grows, and the typical deviation after n rolls is of order 1/\u221an."
+ },
+ {
+  "id": "m1-combinatorics",
+  "module": 1,
+  "title": "Counting schemes",
+  "subtitle": "Order, replacement and the four counts",
+  "math": "Ordered with replacement: n^r. Ordered without: (n)_r = n(n\u22121)\u2026(n\u2212r+1). Unordered without: C(n,r). Unordered with replacement: C(n+r\u22121,r) by stars and bars."
+ },
+ {
+  "id": "m1-bayes",
+  "module": 1,
+  "title": "Bayes' theorem explorer",
+  "subtitle": "Prevalence, sensitivity, specificity and the posterior",
+  "math": "P(D|+) = P(+|D)P(D) / [P(+|D)P(D) + P(+|not D)P(not D)]. The denominator is the law of total probability; the ratio of the two terms is the likelihood ratio times the prior odds."
+ },
+ {
+  "id": "m1-independence",
+  "module": 1,
+  "title": "Independence tester",
+  "subtitle": "A 2\u00d72 joint table with its marginals",
+  "math": "X and Y are independent exactly when p(x,y) = p_X(x)p_Y(y) for every cell. The maximum absolute deviation between the joint and the product of the marginals is a direct measure of dependence."
+ },
+ {
+  "id": "m2-pmf",
+  "module": 2,
+  "title": "PMF and CDF explorer",
+  "subtitle": "Binomial, Poisson and geometric families",
+  "math": "The pmf gives P(X = k) and the CDF is its running sum F(k) = \u03a3_{j\u2264k} p(j). The plotted mean and variance are computed by summing over the pmf, so they can be compared with the closed forms np, np(1\u2212p), \u03bb, and (1\u2212p)/p\u00b2."
+ },
+ {
+  "id": "m2-density",
+  "module": 2,
+  "title": "Density and distribution function",
+  "subtitle": "Normal, exponential, gamma and uniform",
+  "math": "For a continuous variable P(a < X \u2264 b) = \u222b_a^b f. The CDF is F(x) = \u222b_{\u2212\u221e}^x f, computed here by numerical integration; the median is the point where F = 1/2, found by bisection."
+ },
+ {
+  "id": "m2-transform",
+  "module": 2,
+  "title": "Transformation of a random variable",
+  "subtitle": "The density of Y = g(X) for four maps",
+  "math": "The histogram of g(X) estimates the density of Y. For a monotone g, f_Y(y) = f_X(g^{-1}(y))|d/dy g^{-1}(y)|; for a two-to-one map such as the square or the absolute value, the two branches add."
+ },
+ {
+  "id": "m2-compare",
+  "module": 2,
+  "title": "Comparing families",
+  "subtitle": "Three densities on one axis",
+  "math": "Families differ in shape, not only in mean and variance: the normal is symmetric with exponential tails, the gamma is skewed with a polynomial factor, and the beta is confined to (0,1). Matching the first two moments does not make two families interchangeable."
+ },
+ {
+  "id": "m3-joint",
+  "module": 3,
+  "title": "Joint density and marginals",
+  "subtitle": "Bivariate normal with adjustable correlation",
+  "math": "f(x,y) for the bivariate normal, with conditional mean \u03bc_Y + \u03c1(\u03c3_Y/\u03c3_X)(x \u2212 \u03bc_X) and conditional variance \u03c3_Y\u00b2(1 \u2212 \u03c1\u00b2). The level sets are ellipses whose axes are the eigenvectors of the covariance matrix."
+ },
+ {
+  "id": "m3-correlation",
+  "module": 3,
+  "title": "Covariance and correlation",
+  "subtitle": "Scatter plots, the fitted line and r\u00b2",
+  "math": "r = Cov(X,Y)/(\u03c3_X\u03c3_Y) measures linear association only. Switching to the quadratic relationship keeps r near zero while Y is a deterministic function of X \u2014 the standard demonstration that zero correlation is not independence."
+ },
+ {
+  "id": "m3-convolution",
+  "module": 3,
+  "title": "Convolution: the law of a sum",
+  "subtitle": "Sums of 1 to 12 independent variables",
+  "math": "f_{X+Y}(z) = \u222b f_X(x) f_Y(z\u2212x) dx for independent summands. The normal curve drawn for comparison has the same mean and variance as the simulated sum; the agreement improves as the number of summands grows, which is the central limit theorem."
+ },
+ {
+  "id": "m3-jacobian",
+  "module": 3,
+  "title": "Linear map and the Jacobian",
+  "subtitle": "A point cloud under Y = AX",
+  "math": "For a linear map the density transforms as f_Y(y) = f_X(A^{-1}y)|det A|^{-1}. The determinant is the area (volume) scaling factor: the cloud's spread grows or shrinks by |det A|, and a negative determinant reverses orientation."
+ },
+ {
+  "id": "m4-lln",
+  "module": 4,
+  "title": "Law of large numbers",
+  "subtitle": "Running averages from several independent runs",
+  "math": "Each path is (X_1+\u2026+X_n)/n for independent draws. The strong law says every path converges to the mean almost surely; the Cauchy case shows what happens when the mean does not exist \u2014 the average never settles."
+ },
+ {
+  "id": "m4-clt",
+  "module": 4,
+  "title": "Central limit theorem",
+  "subtitle": "Standardised sums against the normal density",
+  "math": "For i.i.d. summands with mean \u03bc and variance \u03c3\u00b2, (S_n \u2212 n\u03bc)/(\u03c3\u221an) converges in distribution to N(0,1). The Kolmogorov distance printed below the plot is the maximum gap between the empirical distribution function and \u03a6."
+ },
+ {
+  "id": "m4-berry-esseen",
+  "module": 4,
+  "title": "Berry\u2013Esseen error bound",
+  "subtitle": "Actual error versus the guaranteed bound",
+  "math": "sup_x |F_n(x) \u2212 \u03a6(x)| \u2264 C\u03c1/(\u03c3\u00b3\u221an) with \u03c1 = E|X \u2212 \u03bc|\u00b3 and C \u2248 0.4748. The bound is uniform in x, so it controls the tails and is consequently conservative in the centre."
+ },
+ {
+  "id": "m4-modes",
+  "module": 4,
+  "title": "Convergence of a numerical sequence",
+  "subtitle": "How fast the deviations vanish",
+  "math": "For X_n = 1/n the probability of a deviation above \u03b5 is zero once n > 1/\u03b5; for X_n = 1/\u221an it is zero once n > 1/\u03b5\u00b2. This 1/\u221an versus 1/n difference is the same rate gap that separates the central limit theorem from the law of large numbers."
+ },
+ {
+  "id": "m5-markov",
+  "module": 5,
+  "title": "Markov chain simulator",
+  "subtitle": "A three-state chain with editable transition matrix",
+  "math": "Rows are normalised to sum to one. The stationary distribution solves \u03c0P = \u03c0; the empirical occupancy of a long path estimates it, and the residual \u03c0P \u2212 \u03c0 printed below should be zero to numerical precision."
+ },
+ {
+  "id": "m5-stationary",
+  "module": 5,
+  "title": "Stationary distribution and convergence rate",
+  "subtitle": "A two-state chain, solved exactly",
+  "math": "For P = [[a,1\u2212a],[1\u2212b,b]] the stationary distribution is \u03c0 = ((1\u2212b)/(2\u2212a\u2212b), (1\u2212a)/(2\u2212a\u2212b)) and p\u2081\u2081\u207d\u207f\u207e = \u03c0\u2081 + (1\u2212\u03c0\u2081)\u03bb\u2082\u207f with \u03bb\u2082 = a+b\u22121. Convergence is geometric at rate |\u03bb\u2082|."
+ },
+ {
+  "id": "m5-poisson",
+  "module": 5,
+  "title": "Poisson process paths",
+  "subtitle": "Arrivals on a time axis for several independent runs",
+  "math": "Arrivals occur at rate \u03bb; the count in an interval of length L is Poisson(\u03bbL), so the mean and variance of the count both equal \u03bbL. Inter-arrival times are i.i.d. exponential with mean 1/\u03bb."
+ },
+ {
+  "id": "m5-interarrival",
+  "module": 5,
+  "title": "Inter-arrival times",
+  "subtitle": "Simulated gaps against the exponential density",
+  "math": "If arrivals form a Poisson process of rate \u03bb then the gaps are i.i.d. Exp(\u03bb): mean 1/\u03bb, variance 1/\u03bb\u00b2, median ln2/\u03bb. The mean exceeding the median is the signature of the right skew."
+ },
+ {
+  "id": "m5-nhpp",
+  "module": 5,
+  "title": "Non-homogeneous Poisson process",
+  "subtitle": "A daily cycle, simulated by thinning",
+  "math": "Arrivals follow intensity \u03bb(t) with cumulative intensity \u039b(t) = \u222b\u2080\u1d57 \u03bb. A homogeneous process of rate \u03bb\u0304 \u2265 max \u03bb is generated and each arrival at time t is kept with probability \u03bb(t)/\u03bb\u0304; the surviving process has intensity \u03bb(t)."
+ }
+]

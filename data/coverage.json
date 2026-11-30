@@ -1,0 +1,407 @@
+[
+ {
+  "module": 1,
+  "topic": "Probability Spaces",
+  "page": "m1-t01-probability-spaces.html",
+  "section": "1.1 Probability Spaces: axioms, sigma-algebras, generated spaces",
+  "source": "TB3 Ch. 1 \u00a71.2; TB2 Ch. 1 \u00a71.3, \u00a72.4",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Sample Space",
+  "page": "m1-t02-sample-space.html",
+  "section": "1.2 Sample Space: outcomes, types, product spaces",
+  "source": "TB3 Ch. 1 \u00a71.1; TB2 Ch. 1 \u00a71.1\u20131.2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Events and Probability Measures",
+  "page": "m1-t03-events-and-probability-measures.html",
+  "section": "1.3 Events and Probability Measures: axioms in measure form, construction of measures",
+  "source": "TB3 Ch. 1 \u00a71.2; TB4 Ch. 1",
+  "external": "Billingsley, Probability and Measure (pi-system uniqueness)",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Combinatorial Methods in Probability",
+  "page": "m1-t04-combinatorial-methods.html",
+  "section": "1.4 Combinatorial Methods: multiplication, permutations, combinations, occupancy, inclusion\u2013exclusion",
+  "source": "TB2 Ch. 1 \u00a73.1\u20133.6; TB3 Ch. 1 \u00a71.3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Properties of Probability Measures",
+  "page": "m1-t05-properties-of-probability-measures.html",
+  "section": "1.5 Properties: monotonicity, subadditivity, continuity",
+  "source": "TB3 Ch. 1 \u00a71.2; TB2 Ch. 1 \u00a72.5\u20132.6",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Conditional Probability and Independence",
+  "page": "m1-t06-conditional-probability-and-independence.html",
+  "section": "1.6 Conditional Probability and Independence: pairwise versus mutual independence",
+  "source": "TB3 Ch. 1 \u00a71.4\u20131.5; TB2 Ch. 2 \u00a71\u20132",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Bayes' Theorem",
+  "page": "m1-t07-bayes-theorem.html",
+  "section": "1.7 Bayes' Theorem: proof, odds form, base-rate fallacy",
+  "source": "TB3 Ch. 1 \u00a71.4; TB2 Ch. 2 \u00a72.6",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 1,
+  "topic": "Total Probability",
+  "page": "m1-t08-total-probability.html",
+  "section": "1.8 Total Probability: finite, countable and continuous forms",
+  "source": "TB2 Ch. 2 \u00a72.3; TB3 Ch. 1 \u00a71.4",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Definition and Types of Random Variables",
+  "page": "m2-t01-definition-and-types.html",
+  "section": "2.1 Definition and Types: measurable functions, discrete/continuous/mixed",
+  "source": "TB3 Ch. 2 \u00a72.1; TB2 Ch. 3 \u00a71.1",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Probability Mass Functions (PMF)",
+  "page": "m2-t02-probability-mass-functions.html",
+  "section": "2.2 Probability Mass Functions: definition, properties, standard discrete families",
+  "source": "TB3 Ch. 5 \u00a75.1; TB2 Ch. 3 \u00a74",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Probability Density Functions (PDF)",
+  "page": "m2-t03-probability-density-functions.html",
+  "section": "2.3 Probability Density Functions: densities, geometric probability, continuous families",
+  "source": "TB3 Ch. 5 \u00a75.2; TB2 Ch. 6",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Expectation and Variance of Random Variables",
+  "page": "m2-t04-expectation-and-variance.html",
+  "section": "2.4 Expectation and Variance: linearity, LOTUS, moment identities, inequalities",
+  "source": "TB3 Ch. 3 \u00a73.1, \u00a73.3; TB2 Ch. 3 \u00a72\u20133",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Distribution Functions",
+  "page": "m2-t05-distribution-functions.html",
+  "section": "2.5 Distribution Functions: pmf and density to F, interval probabilities",
+  "source": "TB3 Ch. 2 \u00a72.2; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Cumulative Distribution Functions (CDF)",
+  "page": "m2-t05-distribution-functions.html",
+  "section": "2.5 Distribution Functions (definition and computation of the CDF)",
+  "source": "TB3 Ch. 2 \u00a72.2; TB2 Ch. 6 \u00a71",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Properties of CDF",
+  "page": "m2-t06-properties-of-cdf.html",
+  "section": "2.6 Properties of the CDF: characterisation, atoms, quantiles, decomposition",
+  "source": "TB3 Ch. 2 \u00a72.2\u20132.3; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 2,
+  "topic": "Transformation of Random Variables",
+  "page": "m2-t07-transformation-of-random-variables.html",
+  "section": "2.7 Transformation of Random Variables: monotone and non-monotone maps, extremes",
+  "source": "TB3 Ch. 2 \u00a72.4; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Joint Probability Distributions",
+  "page": "m3-t01-joint-distributions.html",
+  "section": "3.1 Joint Distributions: random vectors, joint pmf and density, joint CDF",
+  "source": "TB3 Ch. 4 \u00a74.1; TB2 Ch. 3 \u00a71.2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Marginal and Conditional Distributions",
+  "page": "m3-t02-marginal-and-conditional.html",
+  "section": "3.2 Marginal and Conditional Distributions: marginalisation, conditional laws",
+  "source": "TB3 Ch. 4 \u00a74.1; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Transformation of Random Vectors",
+  "page": "m3-t04-functions-of-random-variables.html",
+  "section": "3.4 Functions of Random Variables: sums, quotients, products, extremes",
+  "source": "TB3 Ch. 4 \u00a74.3; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Jacobian Determinant and Change of Variables",
+  "page": "m3-t05-jacobian-and-change-of-variables.html",
+  "section": "3.5 Jacobian and Change of Variables: the multivariable density formula",
+  "source": "TB3 Ch. 4 \u00a74.3; TB2 Ch. 10 \u00a72",
+  "external": "MIT OCW 18.05 (change of variables)",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Convolution",
+  "page": "m3-t06-convolution.html",
+  "section": "3.6 Convolution: the law of a sum, closure properties",
+  "source": "TB3 Ch. 4 \u00a74.3; TB2 Ch. 4 \u00a74",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Functions of Random Variables",
+  "page": "m3-t04-functions-of-random-variables.html",
+  "section": "3.4 Functions of Random Variables (distribution-function method)",
+  "source": "TB3 Ch. 4 \u00a74.3; TB4 Ch. 2",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Characteristic Functions",
+  "page": "m3-t09-characteristic-functions.html",
+  "section": "3.9 Characteristic Functions: properties, inversion, continuity theorem",
+  "source": "TB3 Ch. 3 \u00a73.2, Ch. 7 \u00a77.1; TB2 Ch. 9",
+  "external": "Shiryaev, Probability (inversion and continuity theorems)",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Joint Moments",
+  "page": "m3-t07-joint-moments-covariance.html",
+  "section": "3.7 Joint Moments, Covariance and Correlation: mixed moments, covariance matrix",
+  "source": "TB3 Ch. 4 \u00a74.4; TB2 Ch. 10 \u00a71",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 3,
+  "topic": "Moment Generating Functions",
+  "page": "m3-t08-moment-generating-functions.html",
+  "section": "3.8 Moment Generating Functions: moments by differentiation, uniqueness, sums",
+  "source": "TB3 Ch. 3 \u00a73.2; TB2 Ch. 4 \u00a71",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Conditional Expectation",
+  "page": "m4-t01-conditional-expectation.html",
+  "section": "4.1 Conditional Expectation: given an event, a variable, a sigma-algebra",
+  "source": "TB3 Ch. 4 \u00a74.5; TB2 Ch. 6 \u00a76.1",
+  "external": "Billingsley (Radon\u2013Nikodym construction)",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Properties and Applications",
+  "page": "m4-t02-properties-of-conditional-expectation.html",
+  "section": "4.2 Properties: tower, total expectation, total variance, Wald's identity",
+  "source": "TB3 Ch. 4 \u00a74.5; TB2 Ch. 6 \u00a76.2\u20136.3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Regression and Prediction",
+  "page": "m4-t03-regression-and-prediction.html",
+  "section": "4.3 Regression and Prediction: optimal predictors, best linear predictor, R-squared",
+  "source": "TB3 Ch. 4 \u00a74.5; TB2 Ch. 10 \u00a71",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Convergence",
+  "page": "m4-t04-modes-of-convergence.html",
+  "section": "4.4 Modes of Convergence: a.s., in probability, in distribution, in L^p",
+  "source": "TB3 Ch. 7 \u00a77.1; TB2 Ch. 5 \u00a75.1",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Weak and Strong Laws of Large Numbers",
+  "page": "m4-t06-weak-law-of-large-numbers.html",
+  "section": "4.6 Weak Law (Chebyshev and Khinchine) and 4.7 Strong Law (Kolmogorov, fourth-moment proof)",
+  "source": "TB3 Ch. 7 \u00a77.2\u20137.3; TB2 Ch. 5 \u00a75.2\u20135.3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Consequences and Applications",
+  "page": "m4-t07-strong-law-of-large-numbers.html",
+  "section": "4.7 Consequences: Monte Carlo, empirical CDF, normal numbers",
+  "source": "TB3 Ch. 7 \u00a77.3; TB2 Ch. 5 \u00a75.3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Borel-Cantelli Lemma",
+  "page": "m4-t08-borel-cantelli.html",
+  "section": "4.8 Borel\u2013Cantelli Lemmas: both lemmas, applications, three-series outline",
+  "source": "TB3 Ch. 7 \u00a77.1, \u00a77.3; TB2 Ch. 5 \u00a75.4",
+  "external": "Durrett, Probability: Theory and Examples",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Central Limit Theorem: Statement and Applications",
+  "page": "m4-t09-central-limit-theorem.html",
+  "section": "4.9 Central Limit Theorem: statement, proof by characteristic functions, applications",
+  "source": "TB3 Ch. 7 \u00a77.6; TB2 Ch. 9",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Normal Approximation and Berry-Esseen Theorem",
+  "page": "m4-t10-normal-approximation.html",
+  "section": "4.10 Normal Approximation and Berry\u2013Esseen: error bound, continuity correction",
+  "source": "TB3 Ch. 7 \u00a77.6; TB2 Ch. 9",
+  "external": "Feller, Vol. II (Berry\u2013Esseen discussion)",
+  "status": "Complete"
+ },
+ {
+  "module": 4,
+  "topic": "Limit Theorems for Independent Random Variables",
+  "page": "m4-t09-central-limit-theorem.html",
+  "section": "4.9 Lindeberg\u2013Feller theorem (supplementary) and 4.5 subsequence criteria",
+  "source": "TB3 Ch. 7 \u00a77.6; TB2 Ch. 9",
+  "external": "Shiryaev, Probability (Lindeberg\u2013Feller)",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Concept, Definition and Types of Stochastic Processes",
+  "page": "m5-t01-concept-and-types.html",
+  "section": "5.1 Concept and Types: index sets, state spaces, finite-dimensional distributions",
+  "source": "TB2 Ch. 12; TB1 Ch. 1 \u00a71.1",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Stationarity and Ergodicity",
+  "page": "m5-t02-stationarity-and-ergodicity.html",
+  "section": "5.2 Stationarity and Ergodicity: strict and wide-sense, ergodic theorem",
+  "source": "TB1 Ch. 4; TB2 Ch. 12",
+  "external": "Durrett Ch. 6 (ergodic theorem)",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Time Series Analysis",
+  "page": "m5-t03-time-series.html",
+  "section": "5.3 Time Series: autocovariance, AR(1), MA(1), correlogram",
+  "source": "TB1 Ch. 4 \u00a74; TB2 Ch. 12",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Markov Chains",
+  "page": "m5-t04-markov-property.html",
+  "section": "5.4 The Markov Property and Markov Chains: first-step analysis, gambler's ruin",
+  "source": "TB1 Ch. 1 \u00a71.1\u20131.2; TB2 Ch. 5 \u00a71",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Discrete-Time Markov Chains",
+  "page": "m5-t04-markov-property.html",
+  "section": "5.4 Discrete-time chains: definition, time-homogeneity, examples",
+  "source": "TB1 Ch. 1; TB2 Ch. 5",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "State Space and Transition Probabilities",
+  "page": "m5-t05-transition-matrices.html",
+  "section": "5.5 Transition Matrices and Chapman\u2013Kolmogorov: stochastic matrices, n-step transitions",
+  "source": "TB1 Ch. 1 \u00a71.3\u20131.4; TB2 Ch. 5 \u00a72",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Classification of States and Limiting Behavior",
+  "page": "m5-t06-classification-of-states.html",
+  "section": "5.6 Classification of States and 5.7 Stationary and Limiting Distributions",
+  "source": "TB1 Ch. 1 \u00a71.5, Ch. 2; TB2 Ch. 5 \u00a75",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Poisson Process: Definition and Properties",
+  "page": "m5-t08-poisson-process.html",
+  "section": "5.8 The Poisson Process: axioms, superposition, thinning, conditional uniformity",
+  "source": "TB2 Ch. 13; TB1 Ch. 3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Inter-arrival Times and Poisson Counting Process",
+  "page": "m5-t09-interarrival-times.html",
+  "section": "5.9 Inter-arrival Times and the Counting Process: exponential gaps, waiting times",
+  "source": "TB2 Ch. 13; TB1 Ch. 3",
+  "external": "\u2014",
+  "status": "Complete"
+ },
+ {
+  "module": 5,
+  "topic": "Non-Homogeneous Poisson Process",
+  "page": "m5-t10-nonhomogeneous-poisson.html",
+  "section": "5.10 Non-Homogeneous Poisson Processes: intensity, time change, thinning",
+  "source": "TB2 Ch. 13; TB1 Ch. 3",
+  "external": "\u2014",
+  "status": "Complete"
+ }
+]
