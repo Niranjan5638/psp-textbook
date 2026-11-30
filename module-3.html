@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 3: Multiple Random Variables &middot; Probability and Stochastic Processes</title>
+<meta name="description" content="Joint, marginal and conditional distributions, Jacobians, convolution, generating functions and joint moments.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script>
+(function(){try{var t=localStorage.getItem('psp.theme');if(t){document.documentElement.dataset.theme=t;}}catch(e){}})();
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+    <span class="burger"></span>
+  </button>
+  <a class="brand" href="index.html">
+    <span class="brand-mark">&Sigma;</span>
+    <span class="brand-text"><strong>Probability &amp; Stochastic Processes</strong><small>The Complete Digital Textbook</small></span>
+  </a>
+  <div class="topbar-actions">
+    <a class="search-btn" href="search.html" aria-label="Search the textbook">
+      <span class="search-ico" aria-hidden="true"></span><span class="search-hint">Search</span><kbd>Ctrl K</kbd>
+    </a>
+    <button class="icon-btn theme-btn" id="themeBtn" aria-label="Switch colour theme" title="Switch light / dark theme">
+      <span class="theme-ico" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar" aria-label="Textbook navigation">
+<div class="sidebar-inner">
+<a class="side-brand" href="index.html"><span class="side-mark">&Sigma;</span><span><strong>Probability &amp;<br>Stochastic Processes</strong><small>Digital textbook</small></span></a>
+<a class="side-home" href="index.html">Home &amp; course map</a>
+<details class="side-module">
+<summary><span class="side-num">Module 1</span><span class="side-title">Probability Concepts</span></summary>
+<ul>
+<li><a href="module-1.html" class="">Module overview</a></li>
+<li><a class="" href="m1-t01-probability-spaces.html">1.1. Probability Spaces</a></li>
+<li><a class="" href="m1-t02-sample-space.html">1.2. Sample Space</a></li>
+<li><a class="" href="m1-t03-events-and-probability-measures.html">1.3. Events and Probability Measures</a></li>
+<li><a class="" href="m1-t04-combinatorial-methods.html">1.4. Combinatorial Methods in Probability</a></li>
+<li><a class="" href="m1-t05-properties-of-probability-measures.html">1.5. Properties of Probability Measures</a></li>
+<li><a class="" href="m1-t06-conditional-probability-and-independence.html">1.6. Conditional Probability and Independence</a></li>
+<li><a class="" href="m1-t07-bayes-theorem.html">1.7. Bayes&#x27; Theorem</a></li>
+<li><a class="" href="m1-t08-total-probability.html">1.8. Total Probability</a></li>
+<li class="side-extra"><a href="formula-sheet-1.html">Formula sheet</a></li>
+<li class="side-extra"><a href="quiz-1.html">Module quiz</a></li>
+</ul></details>
+<details class="side-module">
+<summary><span class="side-num">Module 2</span><span class="side-title">Random Variables</span></summary>
+<ul>
+<li><a href="module-2.html" class="">Module overview</a></li>
+<li><a class="" href="m2-t01-definition-and-types.html">2.1. Definition and Types of Random Variables</a></li>
+<li><a class="" href="m2-t02-probability-mass-functions.html">2.2. Probability Mass Functions</a></li>
+<li><a class="" href="m2-t03-probability-density-functions.html">2.3. Probability Density Functions</a></li>
+<li><a class="" href="m2-t04-expectation-and-variance.html">2.4. Expectation and Variance of Random Variables</a></li>
+<li><a class="" href="m2-t05-distribution-functions.html">2.5. Distribution Functions</a></li>
+<li><a class="" href="m2-t06-properties-of-cdf.html">2.6. Properties of CDF</a></li>
+<li><a class="" href="m2-t07-transformation-of-random-variables.html">2.7. Transformation of Random Variables</a></li>
+<li><a class="" href="m2-t08-standard-families.html">2.8. The Standard Families of Distributions</a></li>
+<li class="side-extra"><a href="formula-sheet-2.html">Formula sheet</a></li>
+<li class="side-extra"><a href="quiz-2.html">Module quiz</a></li>
+</ul></details>
+<details class="side-module open" open>
+<summary><span class="side-num">Module 3</span><span class="side-title">Multiple Random Variables</span></summary>
+<ul>
+<li><a href="module-3.html" class="active">Module overview</a></li>
+<li><a class="" href="m3-t01-joint-distributions.html">3.1. Joint Probability Distributions</a></li>
+<li><a class="" href="m3-t02-marginal-and-conditional.html">3.2. Marginal and Conditional Distributions</a></li>
+<li><a class="" href="m3-t03-independence-of-random-variables.html">3.3. Independence of Random Variables</a></li>
+<li><a class="" href="m3-t04-functions-of-random-variables.html">3.4. Functions of Random Variables</a></li>
+<li><a class="" href="m3-t05-jacobian-and-change-of-variables.html">3.5. Jacobian Determinant and Change of Variables</a></li>
+<li><a class="" href="m3-t06-convolution.html">3.6. Convolution</a></li>
+<li><a class="" href="m3-t07-joint-moments-covariance.html">3.7. Joint Moments, Covariance and Correlation</a></li>
+<li><a class="" href="m3-t08-moment-generating-functions.html">3.8. Moment Generating Functions</a></li>
+<li><a class="" href="m3-t09-characteristic-functions.html">3.9. Characteristic Functions</a></li>
+<li class="side-extra"><a href="formula-sheet-3.html">Formula sheet</a></li>
+<li class="side-extra"><a href="quiz-3.html">Module quiz</a></li>
+</ul></details>
+<details class="side-module">
+<summary><span class="side-num">Module 4</span><span class="side-title">Expectation</span></summary>
+<ul>
+<li><a href="module-4.html" class="">Module overview</a></li>
+<li><a class="" href="m4-t01-conditional-expectation.html">4.1. Conditional Expectation</a></li>
+<li><a class="" href="m4-t02-properties-of-conditional-expectation.html">4.2. Properties and Applications of Conditional Expectation</a></li>
+<li><a class="" href="m4-t03-regression-and-prediction.html">4.3. Regression and Prediction</a></li>
+<li><a class="" href="m4-t04-modes-of-convergence.html">4.4. Modes of Convergence</a></li>
+<li><a class="" href="m4-t05-relationships-among-modes.html">4.5. Relationships Among the Modes of Convergence</a></li>
+<li><a class="" href="m4-t06-weak-law-of-large-numbers.html">4.6. Weak Law of Large Numbers</a></li>
+<li><a class="" href="m4-t07-strong-law-of-large-numbers.html">4.7. Strong Law of Large Numbers</a></li>
+<li><a class="" href="m4-t08-borel-cantelli.html">4.8. Borel–Cantelli Lemmas</a></li>
+<li><a class="" href="m4-t09-central-limit-theorem.html">4.9. Central Limit Theorem</a></li>
+<li><a class="" href="m4-t10-normal-approximation.html">4.10. Normal Approximation and the Berry–Esseen Theorem</a></li>
+<li class="side-extra"><a href="formula-sheet-4.html">Formula sheet</a></li>
+<li class="side-extra"><a href="quiz-4.html">Module quiz</a></li>
+</ul></details>
+<details class="side-module">
+<summary><span class="side-num">Module 5</span><span class="side-title">Stochastic Processes</span></summary>
+<ul>
+<li><a href="module-5.html" class="">Module overview</a></li>
+<li><a class="" href="m5-t01-concept-and-types.html">5.1. Concept, Definition and Types of Stochastic Processes</a></li>
+<li><a class="" href="m5-t02-stationarity-and-ergodicity.html">5.2. Stationarity and Ergodicity</a></li>
+<li><a class="" href="m5-t03-time-series.html">5.3. Time Series Analysis</a></li>
+<li><a class="" href="m5-t04-markov-property.html">5.4. The Markov Property and Markov Chains</a></li>
+<li><a class="" href="m5-t05-transition-matrices.html">5.5. Transition Matrices and the Chapman–Kolmogorov Equations</a></li>
+<li><a class="" href="m5-t06-classification-of-states.html">5.6. Classification of States and Limiting Behaviour</a></li>
+<li><a class="" href="m5-t07-stationary-distributions.html">5.7. Stationary and Limiting Distributions</a></li>
+<li><a class="" href="m5-t08-poisson-process.html">5.8. The Poisson Process: Definition and Properties</a></li>
+<li><a class="" href="m5-t09-interarrival-times.html">5.9. Inter-arrival Times and the Poisson Counting Process</a></li>
+<li><a class="" href="m5-t10-nonhomogeneous-poisson.html">5.10. Non-Homogeneous Poisson Processes</a></li>
+<li class="side-extra"><a href="formula-sheet-5.html">Formula sheet</a></li>
+<li class="side-extra"><a href="quiz-5.html">Module quiz</a></li>
+</ul></details>
+<details class="side-module"><summary><span class="side-num">Reference</span><span class="side-title">Library</span></summary><ul>
+<li><a class="" href="formula-handbook.html">Formula handbook</a></li>
+<li><a class="" href="theorems.html">Theorem library</a></li>
+<li><a class="" href="glossary.html">Glossary</a></li>
+<li><a class="" href="lab.html">Interactive laboratory</a></li>
+<li><a class="" href="exam.html">Practice examination</a></li>
+<li><a class="" href="search.html">Search</a></li>
+<li><a class="" href="bibliography.html">Bibliography</a></li>
+<li><a class="" href="about.html">About &amp; QA</a></li>
+</ul></details>
+</div></nav>
+<main id="main" class="content" tabindex="-1">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span aria-current="page">Module 3</span></nav>
+<article class="module-page">
+  <header class="module-head">
+    <p class="eyebrow">Module 3</p>
+    <h1>Multiple Random Variables</h1>
+    <div class="objectives"><p class="objectives-title">After this module you should be able to</p><ul><li>Work with joint mass functions, joint densities and joint distribution functions.</li><li>Derive marginals and conditional distributions and test independence.</li><li>Apply the change-of-variables theorem with Jacobians to transformations of random vectors.</li><li>Compute convolutions, joint moments, moment generating functions and characteristic functions.</li></ul></div>
+  </header>
+  <div class="prose"><section id="module3-intro"><h2>Introduction<a class="anchor" href="#module3-intro" aria-label="Link to this section">#</a></h2>
+<p>Real problems rarely involve a single quantity. A portfolio has many returns, a signal has noise added to it, a queue has arrival and service times. Module 3 develops the machinery for several random variables at once.</p>
+<p>The organising idea is the joint distribution: the probability law of the vector <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>. Everything else is derived from it. Marginals come from integrating or summing out unwanted coordinates; conditional distributions come from dividing by the marginal; independence is the factorisation of the joint law; and transformations are handled by the multivariable change-of-variables theorem, whose bookkeeping device is the Jacobian determinant.</p>
+<p>The module also develops the two transform tools that make sums tractable: moment generating functions and characteristic functions. Characteristic functions are emphasised because they exist for every random variable, while moment generating functions need not, and because they convert convolution into multiplication — the technique behind the central limit theorem of Module 4.</p>
+<h3>Order of work</h3>
+<div class="table-wrap"><table><thead><tr><th>Topic</th><th>Question it answers</th></tr></thead><tbody><tr><td>3.1 Joint distributions</td><td>How is the law of a vector specified?</td></tr><tr><td>3.2 Marginal and conditional distributions</td><td>What does one coordinate look like, given the others?</td></tr><tr><td>3.3 Independence of random variables</td><td>When does the joint law factorise?</td></tr><tr><td>3.4 Functions of random variables</td><td>How do we get the distribution of a function of a vector?</td></tr><tr><td>3.5 Jacobians and change of variables</td><td>What replaces the one-dimensional density formula?</td></tr><tr><td>3.6 Convolution</td><td>What is the law of a sum?</td></tr><tr><td>3.7 Joint moments, covariance and correlation</td><td>How do two variables move together?</td></tr><tr><td>3.8 Moment generating functions</td><td>Which transform multiplies under addition?</td></tr><tr><td>3.9 Characteristic functions</td><td>What if the mgf does not exist?</td></tr></tbody></table></div>
+</section></div>
+  <h2>Topic index</h2>
+  <div class="table-wrap"><table class="topic-table"><thead><tr><th>#</th><th>Topic</th><th>What it covers</th><th>Time</th></tr></thead><tbody><tr><td class="num">3.1</td><td><a href="m3-t01-joint-distributions.html">Joint Probability Distributions</a></td><td>Random vectors, joint mass and density functions, joint distribution functions and their properties.</td><td class="mins">50 min</td></tr><tr><td class="num">3.2</td><td><a href="m3-t02-marginal-and-conditional.html">Marginal and Conditional Distributions</a></td><td>Integrating out variables, conditional laws, conditional densities and the multiplication rule for densities.</td><td class="mins">55 min</td></tr><tr><td class="num">3.3</td><td><a href="m3-t03-independence-of-random-variables.html">Independence of Random Variables</a></td><td>Independence as factorisation of the joint law, criteria in terms of pmfs, densities and distribution functions, and what independence buys.</td><td class="mins">45 min</td></tr><tr><td class="num">3.4</td><td><a href="m3-t04-functions-of-random-variables.html">Functions of Random Variables</a></td><td>The distribution of a function of a vector: the distribution-function method, sums, products, ratios, maxima and minima.</td><td class="mins">50 min</td></tr><tr><td class="num">3.5</td><td><a href="m3-t05-jacobian-and-change-of-variables.html">Jacobian Determinant and Change of Variables</a></td><td>The multivariable change-of-variables theorem, Jacobian matrices, linear maps and polar coordinates.</td><td class="mins">55 min</td></tr><tr><td class="num">3.6</td><td><a href="m3-t06-convolution.html">Convolution</a></td><td>The law of a sum, convolution of pmfs and densities, closure properties, and why sums stabilise.</td><td class="mins">50 min</td></tr><tr><td class="num">3.7</td><td><a href="m3-t07-joint-moments-covariance.html">Joint Moments, Covariance and Correlation</a></td><td>Joint and mixed moments, covariance, correlation, the covariance matrix and the bivariate normal.</td><td class="mins">55 min</td></tr><tr><td class="num">3.8</td><td><a href="m3-t08-moment-generating-functions.html">Moment Generating Functions</a></td><td>The mgf, moments from derivatives, uniqueness, sums as products, and when the mgf fails to exist.</td><td class="mins">50 min</td></tr><tr><td class="num">3.9</td><td><a href="m3-t09-characteristic-functions.html">Characteristic Functions</a></td><td>The complex-valued transform that always exists, its properties, inversion, continuity and role in limit theorems.</td><td class="mins">55 min</td></tr></tbody></table></div>
+  <h2>Module resources</h2>
+  
+<div class="card-grid">
+  <a class="card" href="formula-sheet-3.html"><h3>Formula sheet</h3>
+    <p>Every formula in Module 3 with symbols, conditions and cross-references.</p></a>
+  <a class="card" href="quiz-3.html"><h3>Module quiz</h3>
+    <p>Multiple choice, true/false, numerical and conceptual questions with explanations.</p></a>
+  <a class="card" href="lab.html#module-3"><h3>Interactive figures</h3>
+    <p>Simulators and calculators for this module, with the mathematics explained.</p></a>
+  <a class="card" href="theorems.html?module=3"><h3>Theorem library</h3>
+    <p>Statements, assumptions and proofs of the results used in this module.</p></a>
+</div>
+</article>
+
+</main>
+</div>
+<button class="to-top" id="toTop" aria-label="Back to top" hidden>&uarr;</button>
+<footer class="site-foot">
+  <p><strong>Probability and Stochastic Processes</strong> &mdash; a postgraduate digital textbook. Content written for study use; verify against the cited sources before relying on it in research.</p>
+  <p class="foot-links"><a href="about.html">About &amp; quality audit</a> &middot; <a href="bibliography.html">Bibliography</a> &middot; <a href="syllabus.html">Syllabus coverage</a></p>
+</footer>
+<script src="assets/js/app.js" defer></script>
+
+</body>
+</html>
