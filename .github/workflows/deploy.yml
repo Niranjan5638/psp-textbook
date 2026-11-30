@@ -44,6 +44,10 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # create the Pages site on first run instead of failing when the
+          # repository has not had Pages enabled yet
+          enablement: true
 
       - name: Upload the built site
         uses: actions/upload-pages-artifact@v3
