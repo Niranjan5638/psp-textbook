@@ -344,7 +344,7 @@ def build_handbook(formulas: list[dict]) -> str:
     items = []
     for f in formulas:
         items.append({
-            "id": f["id"], "module": f["module"], "cat": f["category"], "name": f["name"],
+            "id": f["id"], "module": f["module"], "cat": f["category"], "name": rich(f["name"]),
             "tex": tokenize_math(f"$${f['tex']}$$"), "symbols": sym(f["symbols"]),
             "conditions": rich(f["conditions"]), "interp": rich(f["interpretation"]),
             "ref": f["ref"], "refTitle": f["ref_title"],

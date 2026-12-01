@@ -25,7 +25,7 @@
       });
       list.innerHTML = rows.map((f) => (
         '<article class="hb-item" id="f-' + f.id + '">' +
-        "<h3>Module " + f.module + " &middot; " + escapeHtml(f.cat) + " &mdash; " + escapeHtml(f.name) + "</h3>" +
+        "<h3>Module " + f.module + " &middot; " + escapeHtml(f.cat) + " &mdash; " + f.name + "</h3>" +
         '<div class="hb-tex">' + f.tex + "</div>" +
         "<p><strong>Symbols.</strong> " + f.symbols + "</p>" +
         "<p><strong>Conditions.</strong> " + f.conditions + "</p>" +

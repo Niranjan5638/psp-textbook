@@ -122,7 +122,7 @@ def formulas_section(forms, anchor):
                    "</tr></thead><tbody>")
         for f in items:
             out.append('<tr><td class="rv-fx">' + tokenize_math("$$" + f["tex"] + "$$") +
-                       '<span class="rv-fname">' + html.escape(f["name"]) + "</span></td><td>" +
+                       '<span class="rv-fname">' + rich(f["name"]) + "</span></td><td>" +
                        _sym(f["symbols"]) + '<br><span class="rv-cond">' + rich(f["conditions"]) +
                        "</span></td></tr>")
         out.append("</tbody></table>")
@@ -449,7 +449,7 @@ def main():
                      + qa_html
                      + "</section>")
 
-    frows = "".join("<p><b>" + html.escape(f["name"]) + '</b> <span class="pg">M' + str(f["module"]) + "</span></p>"
+    frows = "".join("<p><b>" + rich(f["name"]) + '</b> <span class="pg">M' + str(f["module"]) + "</span></p>"
                     for f in sorted(formulas, key=lambda x: x["name"].lower()))
     trows = "".join("<p><b>" + rich(t["name"]) + '</b> <span class="pg">M' + str(t["module"]) + "</span></p>"
                     for t in sorted(theorems, key=lambda x: x["name"].lower()))
