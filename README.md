@@ -53,6 +53,22 @@ The 45 topics are:
 | 4 Expectation | conditional expectation · its properties · regression and prediction · modes of convergence · relationships among them · weak law · strong law · Borel–Cantelli · CLT · Berry–Esseen |
 | 5 Stochastic processes | concept and types · stationarity and ergodicity · time series · Markov property · transition matrices and Chapman–Kolmogorov · classification of states · stationary and limiting distributions · Poisson process · inter-arrival times · non-homogeneous Poisson |
 
+### The revision handbook (print)
+
+`docs/PSP_Revision_Handbook.pdf` is a 61-page A4 handbook for the semester examination, generated
+from the same content and data as the site: every definition, every theorem statement with its
+hypotheses, every formula, the standard methods, 25 worked exam problems, 45 traps and 50 rapid-fire
+questions, plus a one-page cram sheet per module.
+
+```bash
+python3 tools/make_pdf.py            # writes docs/PSP_Revision_Handbook.pdf
+```
+
+The generator renders the HTML with headless Chromium, reads each section's page number from the
+rendered PDF, rebuilds the contents page with those numbers, then stamps running headers, a
+"page / total" footer, PDF bookmarks and metadata with PyMuPDF. It refuses to finish if any raw LaTeX
+reaches the text layer.
+
 ---
 
 ## 2. Technology and why

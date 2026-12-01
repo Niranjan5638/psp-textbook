@@ -208,7 +208,26 @@ Rejected-category checks (from the brief) and their status:
 
 ---
 
-## 9. Reproducing this report
+## 9. The revision handbook (PDF)
+
+`docs/PSP_Revision_Handbook.pdf` is a second deliverable built from the same sources.
+
+| Check | Result |
+| --- | --- |
+| Pages | 61 (A4, 1.5 MB) |
+| Content | 73 definitions, 62 theorem statements, 51 proof/method recipes, 96 formulas, 25 worked exam problems, 45 traps, 50 rapid-fire questions, 5 cram sheets |
+| Mathematics | every expression rendered at build time; 0 raw `$…$` in the text layer |
+| Contents | page numbers read back from the rendered PDF, not typed |
+| Navigation | 51 PDF bookmarks (module → section), metadata title/author/subject set |
+| Layout | 0 text blocks outside the 15 mm margins; running header and "page / total" footer on every page after the cover |
+| Provenance | definitions, theorems, formulas and traps are generated from the same data as the site, so the two cannot disagree |
+
+The generator caught two defects worth recording: a LaTeX macro in one theorem example had been
+mangled into a newline by a Python escape, and the symbols column of the formula sheet was printing
+bare macro names (`\Prob`) instead of rendered symbols. Both were fixed in the shared data path, so
+the site was corrected at the same time.
+
+## 10. Reproducing this report
 
 ```bash
 npm install

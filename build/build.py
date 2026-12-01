@@ -294,6 +294,14 @@ def build_home(modules: list[dict]) -> str:
                                "five modules, rigorous proofs, worked problems, formula sheets and interactive simulations.")
 
 
+def sym(text: str) -> str:
+    """Render a symbols field, wrapping bare LaTeX (no $ delimiters) as maths."""
+    text = str(text)
+    if "\\" in text and "$" not in text:
+        return rich("$" + text + "$")
+    return rich(text)
+
+
 def build_formula_pages(formulas: list[dict], modules: list[dict]) -> dict[str, str]:
     pages: dict[str, str] = {}
     for m in modules:
@@ -309,7 +317,7 @@ def build_formula_pages(formulas: list[dict], modules: list[dict]) -> dict[str, 
                 tex = tokenize_math(f"$${f['tex']}$$")
                 trs.append(f"""<tr id="f-{f['id']}">
   <td class="f-tex">{tex}<span class="f-name">{rich(f['name'])}</span></td>
-  <td><strong>Symbols.</strong> {rich(f['symbols'])}</td>
+  <td><strong>Symbols.</strong> {sym(f['symbols'])}</td>
   <td><strong>Conditions.</strong> {rich(f['conditions'])}</td>
   <td>{rich(f['interpretation'])}<span class="f-ref">See <a href="{f['ref']}">{tp.esc(f['ref_title'])}</a></span></td>
 </tr>""")
@@ -337,7 +345,7 @@ def build_handbook(formulas: list[dict]) -> str:
     for f in formulas:
         items.append({
             "id": f["id"], "module": f["module"], "cat": f["category"], "name": f["name"],
-            "tex": tokenize_math(f"$${f['tex']}$$"), "symbols": rich(f["symbols"]),
+            "tex": tokenize_math(f"$${f['tex']}$$"), "symbols": sym(f["symbols"]),
             "conditions": rich(f["conditions"]), "interp": rich(f["interpretation"]),
             "ref": f["ref"], "refTitle": f["ref_title"],
         })
